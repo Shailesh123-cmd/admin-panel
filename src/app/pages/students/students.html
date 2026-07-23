@@ -1,0 +1,87 @@
+<div class="page students-page">
+  <header class="header-card">
+    <div class="header-text">
+      <h1>Manage Students</h1>
+      <p>View, add, edit, approve, and suspend students.</p>
+    </div>
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+          />
+        </svg>
+      </div>
+      <span class="profile-label">Welcome, Admin</span>
+    </div>
+  </header>
+
+  <div class="card">
+    <div class="card-header">
+      <h3>
+        <svg class="card-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"
+          />
+        </svg>
+        Manage Students
+      </h3>
+      <input class="search-box" type="search" placeholder="Search student..." />
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+            <th>Payment</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>
+      <svg class="card-icon" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M15 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+        />
+      </svg>
+      Add Student
+    </h3>
+
+    <form (submit)="$event.preventDefault()">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="student-name">Full Name</label>
+          <input id="student-name" type="text" />
+        </div>
+        <div class="form-group">
+          <label for="student-email">Email</label>
+          <input id="student-email" type="email" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="student-phone">Phone</label>
+          <input id="student-phone" type="text" />
+        </div>
+        <div class="form-group">
+          <label for="student-course">Course</label>
+          <select id="student-course">
+            <option value="">Select Course</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary">Add Student</button>
+    </form>
+  </div>
+</div>

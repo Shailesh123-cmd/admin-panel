@@ -1,0 +1,102 @@
+<div class="page videos-page">
+  <header class="header-card">
+    <div class="header-text">
+      <h1>Upload Videos</h1>
+      <p>Upload lectures, transcripts, thumbnails, and course videos.</p>
+    </div>
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+          />
+        </svg>
+      </div>
+      <span class="profile-label">Welcome, Admin</span>
+    </div>
+  </header>
+
+  <div class="card">
+    <h3>
+      <svg class="card-icon" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"
+        />
+      </svg>
+      Upload New Lecture
+    </h3>
+
+    <form (submit)="$event.preventDefault()">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="video-title">Video Title</label>
+          <input id="video-title" type="text" />
+        </div>
+        <div class="form-group">
+          <label for="video-category">Course Category</label>
+          <select id="video-category">
+            <option value="">Select Category</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="lesson-number">Lesson Number</label>
+          <input id="lesson-number" type="number" />
+        </div>
+        <div class="form-group">
+          <label for="video-duration">Video Duration</label>
+          <input id="video-duration" type="text" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="video-description">Video Description</label>
+        <textarea id="video-description"></textarea>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="video-file">Upload Video</label>
+          <input id="video-file" type="file" accept="video/*" />
+        </div>
+        <div class="form-group">
+          <label for="transcript-file">Upload Transcript</label>
+          <input id="transcript-file" type="file" accept=".pdf,.doc,.docx" />
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-primary">Publish Lecture</button>
+        <button type="reset" class="btn btn-outline">Clear</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="card">
+    <h3>
+      <svg class="card-icon" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"
+        />
+      </svg>
+      Uploaded Videos
+    </h3>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+import { Component, ViewEncapsulation } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { Sidebar } from './sidebar/sidebar';
+
+@Component({
+  selector: 'app-admin-layout',
+  imports: [RouterOutlet, Sidebar],
+  templateUrl: './admin-layout.html',
+  styleUrl: './admin-layout.css',
+  encapsulation: ViewEncapsulation.None,
+})
+export class AdminLayout {}

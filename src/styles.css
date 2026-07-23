@@ -1,1 +1,30 @@
-/* You can add global styles to this file, and also import other style files */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --red: #a52a2a;
+  --red-dark: #7f0000;
+  --red-light: #fdf0f0;
+  --red-pink: #fce8e8;
+  --bg: #f8f9fa;
+  --white: #ffffff;
+  --text: #2c2c2c;
+  --text-muted: #6c757d;
+  --border: #e9ecef;
+  --green-bg: #e8f5e9;
+  --green-text: #2e7d32;
+  --orange-bg: #fff3e0;
+  --orange-text: #e65100;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+}
